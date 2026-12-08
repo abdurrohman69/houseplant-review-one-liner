@@ -10,7 +10,7 @@ The one-line performance review a houseplant would write about its caretaker —
 
 ## The line
 
-111 characters, a single line. The plant speaks for itself: flattered by the nickname, unimpressed by the care, surviving on rations. It beat five other candidates scored against the brief's weights (plant's voice first, then comic timing, originality, economy) — the first-person survival detail and the hostage image are fresher than the familiar "meets expectations" HR joke.
+158 characters, a single line. Upgrade resubmit: the first line placed rank 1203 at 51.4%, so 16 new variants were generated after banning the obvious premises (HR-format review, low-maintenance/hostage, generic forgotten watering), and the champion had to beat the incumbent plus three winner archetypes in blind pairwise duels in both label orders before replacing it. The winning mechanism is plant-specific — the lean every owner reads as reaching for light is thirst — anchored by an exact 7:12 scene and a closing verdict the line collapses without.
 
 ## Run
 

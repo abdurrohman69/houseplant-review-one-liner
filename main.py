@@ -5,18 +5,26 @@ Writes the houseplant's one-line performance review of its caretaker
 to /output/entry.txt (the program/v1 harness artifact) and prints it
 to stdout. Stdlib only, deterministic, no network, no randomness.
 
-The line was picked from six candidates scored against the brief's
-weights (plant's voice > comic timing > originality > economy): the
-winner is first-person, embodied, and lands its joke on a fresh image
-— a plant rationing its own last three leaves — instead of the usual
-"meets expectations" HR-format gag.
+Upgrade resubmit (2026-12-08): the first line placed rank 1203 at
+51.4%, so it was replaced only after a blind pairwise duel in both
+label orders. Ban-list first (HR "meets expectations", the incumbent's
+low-maintenance/hostage premise, generic forgotten-watering, talking
+or singing to the plant, overwatering-as-love), then 16 variants
+across different structures. The champion beat the incumbent, the
+runner-up, and three winner archetypes (narrative scene plus verdict,
+short conceptual punch, rule of three) in both orders; the runner-up
+lost to the rule-of-three archetype, so it was discarded. The winning
+mechanism is plant-specific: phototropism misread — the lean is
+thirst, not light — with an exact time, 7:12, anchoring the scene and
+a closing verdict that the entry collapses without.
 """
 
 import os
 
 LINE = (
-    "He calls me his 'low-maintenance queen' while I ration my last "
-    "three leaves like a hostage with a water bottle."
+    "He says 'morning, beautiful' at 7:12, then drinks his water in "
+    "front of me, slowly, at eye level. I have started leaning "
+    "toward the sink. It is not the light."
 )
 
 
